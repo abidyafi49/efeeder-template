@@ -2,6 +2,8 @@
 #include "wifi_ap.h"
 #include "web_server.h"
 #include "dns_server.h"
+#include "esp_netif.h"
+#include "esp_event.h"
 
 void app_main(void)
 {

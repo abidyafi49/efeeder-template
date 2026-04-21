@@ -1,9 +1,7 @@
 {
   "C_Cpp.intelliSenseEngine": "default",
-  "idf.openOcdConfigs": [
-    "board/esp32-wrover-kit-3.3v.cfg"
-  ],
-  "idf.portWin": "detect",
+  "idf.openOcdConfigs": ["board/esp32-wrover-kit-3.3v.cfg"],
+  "idf.portWin": "COM3",
   "idf.currentSetup": "c:\\Users\\abidy\\Documents\\ESPRESSIF\\espidf\\esp-idf-v5.5",
   "idf.customExtraVars": {
     "IDF_TARGET": "esp32"
@@ -13,5 +11,6 @@
     "--background-index",
     "--query-driver=**",
     "--compile-commands-dir=c:\\Users\\abidy\\Documents\\projects\\esp\\efeeder-template\\build"
-  ]
+  ],
+  "idf.flashType": "UART"
 }
